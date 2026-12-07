@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Library website for accessing books, journals and library services.">
+  <title>Services | EduLib Digital Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="site-header">
+    <h1>EduLib Digital Library</h1>
+    <p>Books, journals and reading resources for students and faculty</p>
+  </header>
+  <nav id="main-nav" aria-label="Main navigation">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav-list">&#9776; Menu</button>
+    <ul id="main-nav-list">
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="catalogue.html" >Book Catalogue</a></li>
+      <li><a href="journals.html" >Journals</a></li>
+      <li><a href="gallery.html" >Gallery</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="contact.html" >Contact Us</a></li>
+    </ul>
+  </nav>
+  <main id="content" class="container">
+    <h2>Library Services</h2>
+    <div class="table-wrap"><table>
+      <caption>Table 3: Membership and issue rules</caption>
+      <thead><tr><th scope="col">Member Type</th><th scope="col">Books Allowed</th><th scope="col">Loan Period</th></tr></thead>
+      <tbody>
+        <tr><td>Student</td><td>3</td><td>14 days</td></tr>
+        <tr><td>Faculty</td><td>10</td><td>30 days</td></tr>
+        <tr><td>Research Scholar</td><td>5</td><td>21 days</td></tr>
+      </tbody>
+    </table></div>
+    <h3>Late-fine calculator</h3>
+    <form id="fine-form" action="#" novalidate>
+      <label for="member">Member type</label>
+      <select id="member" name="member"><option>Student</option><option>Faculty</option><option>Research Scholar</option></select>
+      <label for="days">Days the book was kept</label>
+      <input type="number" id="days" name="days" min="1" max="365" value="20" required>
+      <p><button class="btn" type="submit">Calculate fine</button></p>
+      <p id="fine-result" class="note" role="status"></p>
+    </form>
+    <h3>Other services</h3>
+    <ul>
+      <li>Book issue, return and renewal</li>
+      <li>Reading room and reference section</li>
+      <li>Access to e-books and journals</li>
+      <li>New book request service</li>
+    </ul>
+  </main>
+
+  <footer><p>&copy; <span id="year">2026</span> EduLib Digital Library. Library hours: Mon-Sat, 9:00 AM - 6:00 PM.</p></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

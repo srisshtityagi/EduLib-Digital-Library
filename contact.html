@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Library website for accessing books, journals and library services.">
+  <title>Contact Us | EduLib Digital Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="site-header">
+    <h1>EduLib Digital Library</h1>
+    <p>Books, journals and reading resources for students and faculty</p>
+  </header>
+  <nav id="main-nav" aria-label="Main navigation">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav-list">&#9776; Menu</button>
+    <ul id="main-nav-list">
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="catalogue.html" >Book Catalogue</a></li>
+      <li><a href="journals.html" >Journals</a></li>
+      <li><a href="gallery.html" >Gallery</a></li>
+      <li><a href="services.html" >Services</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+    </ul>
+  </nav>
+  <main id="content" class="container">
+    <h2>Contact Us</h2>
+    <p>Send a query or request a new book using the form below.</p>
+    <form id="contact-form" action="#" method="post" novalidate>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+      <span class="error" id="name-error" role="alert"></span>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+      <span class="error" id="email-error" role="alert"></span>
+
+      <label for="type">Member Type</label>
+      <select id="type" name="type"><option>Student</option><option>Faculty</option><option>Research Scholar</option></select>
+
+      <fieldset>
+        <legend>Request Type</legend>
+        <label><input type="radio" name="req" value="query" checked> General query</label>
+        <label><input type="radio" name="req" value="book"> New book request</label>
+      </fieldset>
+
+      <label for="msg">Message</label>
+      <textarea id="msg" name="msg" rows="5" required></textarea>
+      <span class="error" id="msg-error" role="alert"></span>
+
+      <p><button class="btn" type="submit">Submit</button></p>
+      <p id="form-status" class="note" role="status"></p>
+    </form>
+    <p>Email: library@example.edu &nbsp;|&nbsp; Phone: 0120-0000000</p>
+  </main>
+
+  <footer><p>&copy; <span id="year">2026</span> EduLib Digital Library. Library hours: Mon-Sat, 9:00 AM - 6:00 PM.</p></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

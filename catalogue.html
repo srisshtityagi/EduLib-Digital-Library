@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Library website for accessing books, journals and library services.">
+  <title>Book Catalogue | EduLib Digital Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="site-header">
+    <h1>EduLib Digital Library</h1>
+    <p>Books, journals and reading resources for students and faculty</p>
+  </header>
+  <nav id="main-nav" aria-label="Main navigation">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav-list">&#9776; Menu</button>
+    <ul id="main-nav-list">
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="catalogue.html" class="active">Book Catalogue</a></li>
+      <li><a href="journals.html" >Journals</a></li>
+      <li><a href="gallery.html" >Gallery</a></li>
+      <li><a href="services.html" >Services</a></li>
+      <li><a href="contact.html" >Contact Us</a></li>
+    </ul>
+  </nav>
+  <main id="content" class="container">
+    <h2>Book Catalogue</h2>
+    <p>Use the table below to check the books held by the library and their availability.</p>
+    <div class="toolbar">
+      <div><label for="search">Search books</label><input type="search" id="search" placeholder="Title, author or subject"></div>
+      <div><label for="status-filter">Status</label><select id="status-filter"><option value="all">All</option><option value="Available">Available</option><option value="Issued">Issued</option></select></div>
+    </div>
+    <p id="result-count" class="note" aria-live="polite"></p>
+    <div class="table-wrap"><table id="catalogue-table">
+      <caption>Table 1: Sample book catalogue</caption>
+      <thead><tr><th scope="col">Book ID</th><th scope="col">Title</th><th scope="col">Author</th><th scope="col">Subject</th><th scope="col">Status</th></tr></thead>
+      <tbody>
+        <tr><td>B001</td><td>Introduction to Algorithms</td><td>T. Cormen</td><td>Computer Science</td><td>Available</td></tr>
+        <tr><td>B002</td><td>Web Design with HTML5</td><td>J. Duckett</td><td>Web Technology</td><td>Available</td></tr>
+        <tr><td>B003</td><td>Database System Concepts</td><td>A. Silberschatz</td><td>Databases</td><td>Issued</td></tr>
+        <tr><td>B004</td><td>Engineering Mathematics</td><td>B. S. Grewal</td><td>Mathematics</td><td>Available</td></tr>
+        <tr><td>B005</td><td>Artificial Intelligence Basics</td><td>S. Russell</td><td>AI &amp; ML</td><td>Available</td></tr>
+        <tr><td>B006</td><td>Operating System Concepts</td><td>A. Silberschatz</td><td>Systems</td><td>Issued</td></tr>
+        <tr><td>B007</td><td>Digital Electronics</td><td>M. Mano</td><td>Electronics</td><td>Available</td></tr>
+        <tr><td>B008</td><td>Data Structures in C</td><td>R. Kanetkar</td><td>Programming</td><td>Available</td></tr>
+      </tbody>
+    </table></div>
+  </main>
+
+  <footer><p>&copy; <span id="year">2026</span> EduLib Digital Library. Library hours: Mon-Sat, 9:00 AM - 6:00 PM.</p></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

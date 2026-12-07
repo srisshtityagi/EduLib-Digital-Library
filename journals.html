@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Library website for accessing books, journals and library services.">
+  <title>Journals | EduLib Digital Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="site-header">
+    <h1>EduLib Digital Library</h1>
+    <p>Books, journals and reading resources for students and faculty</p>
+  </header>
+  <nav id="main-nav" aria-label="Main navigation">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav-list">&#9776; Menu</button>
+    <ul id="main-nav-list">
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="catalogue.html" >Book Catalogue</a></li>
+      <li><a href="journals.html" class="active">Journals</a></li>
+      <li><a href="gallery.html" >Gallery</a></li>
+      <li><a href="services.html" >Services</a></li>
+      <li><a href="contact.html" >Contact Us</a></li>
+    </ul>
+  </nav>
+  <main id="content" class="container">
+    <h2>Journals and Magazines</h2>
+    <p>Browse the academic journals subscribed by the library.</p>
+    <div class="table-wrap"><table>
+      <caption>Table 2: Available journals</caption>
+      <thead><tr><th scope="col">Journal Name</th><th scope="col">Frequency</th><th scope="col">Area</th></tr></thead>
+      <tbody>
+        <tr><td>Journal of Computer Science</td><td>Quarterly</td><td>Computer Science</td></tr>
+        <tr><td>International Journal of AI Research</td><td>Monthly</td><td>Artificial Intelligence</td></tr>
+        <tr><td>Web Technologies Review</td><td>Bi-monthly</td><td>Web Development</td></tr>
+        <tr><td>Journal of Engineering Education</td><td>Quarterly</td><td>Education</td></tr>
+      </tbody>
+    </table></div>
+    <p>For off-campus access, please <a href="contact.html">contact the librarian</a>.</p>
+  </main>
+
+  <footer><p>&copy; <span id="year">2026</span> EduLib Digital Library. Library hours: Mon-Sat, 9:00 AM - 6:00 PM.</p></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

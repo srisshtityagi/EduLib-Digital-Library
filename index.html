@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Library website for accessing books, journals and library services.">
+  <title>Home | EduLib Digital Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="site-header">
+    <h1>EduLib Digital Library</h1>
+    <p>Books, journals and reading resources for students and faculty</p>
+  </header>
+  <nav id="main-nav" aria-label="Main navigation">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav-list">&#9776; Menu</button>
+    <ul id="main-nav-list">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="catalogue.html" >Book Catalogue</a></li>
+      <li><a href="journals.html" >Journals</a></li>
+      <li><a href="gallery.html" >Gallery</a></li>
+      <li><a href="services.html" >Services</a></li>
+      <li><a href="contact.html" >Contact Us</a></li>
+    </ul>
+  </nav>
+  <main id="content" class="container">
+    <section class="hero">
+      <p id="greeting" class="greeting"></p>
+      <h2>Welcome to the Digital Library</h2>
+      <p>Search the catalogue, read journals and use library services from one place, anytime.</p>
+      <a class="btn" href="catalogue.html">Browse Catalogue</a>
+    </section>
+    <h2>What You Can Do</h2>
+    <div class="cards">
+      <article class="card"><h3>Find Books</h3><p>Browse textbooks and reference books by subject and author.</p><a href="catalogue.html">Open catalogue</a></article>
+      <article class="card"><h3>Read Journals</h3><p>Access academic journals and magazines in engineering and science.</p><a href="journals.html">View journals</a></article>
+      <article class="card"><h3>Library Services</h3><p>Issue, return, renewal and membership information.</p><a href="services.html">See services</a></article>
+      <article class="card"><h3>Ask a Librarian</h3><p>Request a new title or send us your query.</p><a href="contact.html">Contact us</a></article>
+    </div>
+    <h2>New Arrivals</h2>
+    <div class="gallery">
+      <figure><img src="img/book1.png" alt="Cover of Introduction to Algorithms"><figcaption>Introduction to Algorithms</figcaption></figure>
+      <figure><img src="img/book2.png" alt="Cover of Web Design with HTML5"><figcaption>Web Design with HTML5</figcaption></figure>
+      <figure><img src="img/book5.png" alt="Cover of Artificial Intelligence Basics"><figcaption>Artificial Intelligence Basics</figcaption></figure>
+    </div>
+  </main>
+
+  <footer><p>&copy; <span id="year">2026</span> EduLib Digital Library. Library hours: Mon-Sat, 9:00 AM - 6:00 PM.</p></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Digital Library website for accessing books, journals and library services.">
+  <title>Gallery | EduLib Digital Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="site-header">
+    <h1>EduLib Digital Library</h1>
+    <p>Books, journals and reading resources for students and faculty</p>
+  </header>
+  <nav id="main-nav" aria-label="Main navigation">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav-list">&#9776; Menu</button>
+    <ul id="main-nav-list">
+      <li><a href="index.html" >Home</a></li>
+      <li><a href="catalogue.html" >Book Catalogue</a></li>
+      <li><a href="journals.html" >Journals</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="services.html" >Services</a></li>
+      <li><a href="contact.html" >Contact Us</a></li>
+    </ul>
+  </nav>
+  <main id="content" class="container">
+    <h2>Resource Gallery</h2>
+    <p>Featured books available in the library.</p>
+    <div class="gallery">
+      <figure><img src="img/book1.png" alt="Cover of Introduction to Algorithms"><figcaption>Introduction to Algorithms</figcaption></figure>
+      <figure><img src="img/book2.png" alt="Cover of Web Design with HTML5"><figcaption>Web Design with HTML5</figcaption></figure>
+      <figure><img src="img/book3.png" alt="Cover of Database System Concepts"><figcaption>Database System Concepts</figcaption></figure>
+      <figure><img src="img/book4.png" alt="Cover of Engineering Mathematics"><figcaption>Engineering Mathematics</figcaption></figure>
+      <figure><img src="img/book5.png" alt="Cover of Artificial Intelligence Basics"><figcaption>Artificial Intelligence Basics</figcaption></figure>
+      <figure><img src="img/book6.png" alt="Cover of Operating System Concepts"><figcaption>Operating System Concepts</figcaption></figure>
+      <figure><img src="img/book7.png" alt="Cover of Digital Electronics"><figcaption>Digital Electronics</figcaption></figure>
+      <figure><img src="img/book8.png" alt="Cover of Data Structures in C"><figcaption>Data Structures in C</figcaption></figure>
+    </div>
+  </main>
+
+  <footer><p>&copy; <span id="year">2026</span> EduLib Digital Library. Library hours: Mon-Sat, 9:00 AM - 6:00 PM.</p></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
